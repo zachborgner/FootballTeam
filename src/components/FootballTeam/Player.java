@@ -10,25 +10,25 @@ public final class Player {
      */
     public enum Position {
         /** Quarterback. */
-        QB,
+        QuarterBack,
         /** Running Back. */
-        RB,
+        RunningBack,
         /** Wide Receiver. */
-        WR,
+        WideReceiver,
         /** Tight End. */
-        TE,
+        TightEnd,
         /** Offensive Line. */
-        OL,
+        OffensiveLine,
         /** Defensive Line. */
-        DL,
+        DefensiveLine,
         /** Linebacker. */
-        LB,
+        Linebacker,
         /** Cornerback. */
-        CB,
+        Cornerback,
         /** Safety. */
-        S,
+        Safety,
         /** Kicker. */
-        K
+        Kicker
     }
 
     /** The name of the player. */
