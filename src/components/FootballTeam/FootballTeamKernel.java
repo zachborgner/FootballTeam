@@ -1,9 +1,11 @@
 package components.FootballTeam;
 
+import components.standard.Standard;
+
 /**
  * Represents a football team.
  */
-public interface FootballTeamKernel {
+public interface FootballTeamKernel extends Standard<FootballTeam> {
 
     /**
      * Adds a player to the team.
@@ -27,15 +29,6 @@ public interface FootballTeamKernel {
      * @return the player with the given name
      */
     Player removePlayer(String name);
-
-    /**
-     * Checks if a player is on the team.
-     *
-     * @param name
-     *            name of player to check
-     * @return true if player is in FootballTeam, false otherwise
-     */
-    boolean hasPlayer(String name);
 
     /**
      * Returns the number of players on the team.
