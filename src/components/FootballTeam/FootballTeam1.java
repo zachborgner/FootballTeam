@@ -60,52 +60,19 @@ public final class FootballTeam1 extends FootballTeamSecondary {
     public Player removePlayer(String name) {
         assert this.hasPlayer(name) : "Violation of: hasPlayer(name)";
         assert name != null : "Violation of: name is not null";
+        Player player = null;
 
         for (int i = 0; i < this.rep.length(); i++) {
             if (this.rep.entry(i).getName().equals(name)) {
-                return this.rep.remove(i);
+                player = this.rep.remove(i);
+                break;
             }
         }
-        return null;
-    }
-
-    @Override
-    public boolean hasPlayer(String name) {
-        boolean contains = false;
-        for (int i = 0; i < this.rep.length(); i++) {
-            if (this.rep.entry(i).getName().equals(name)) {
-                contains = true;
-            }
-        }
-        return contains;
+        return player;
     }
 
     @Override
     public int size() {
         return this.rep.length();
-    }
-
-    @Override
-    public Player findPlayer(String name) {
-        assert name != null : "Violation of: name is not null";
-        Player player = null;
-        for (int i = 0; i < this.rep.length(); i++) {
-            if (this.rep.entry(i).getName().equals(name)) {
-                player = this.rep.entry(i);
-            }
-        }
-        return player;
-    }
-
-    @Override
-    public Player findPlayer(int number) {
-        assert number >= 0 : "Violation of: number >= 0";
-        Player player = null;
-        for (int i = 0; i < this.rep.length(); i++) {
-            if (this.rep.entry(i).getNumber() == number) {
-                player = this.rep.entry(i);
-            }
-        }
-        return player;
     }
 }
