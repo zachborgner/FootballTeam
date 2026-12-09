@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+This project has definitely helped build my understanding of how these components work and how one is created. The process of having to connect each class and create different methods and objects gave me better understanding of how real components are built.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+I think specifically this pro ject has helped me most with the class connections. I always understood how to create a method and where the methods go but it was always difficult for me to understand which classes extended or implemented the others. I was able to figure this out thanks to your feedback and looking back at other OSU components.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I have always leaned more towards the Cybersecurity side of CSE because my cousin works in Cybersecurity but I also enjoy learning about software development and I find it very interesting. This project has had a positive impact on my thoughts on software development and it is definitely something I still enjoy.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,27 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+One of the skills that I would use for this project was using my resources to my advantage and researching other components to see how they are built so that I can apply that to this project. Another skill was applying the feedback that I got. I had a few mistakes that needed to be fixed that I didn't notice in the first submission so the feedback was very helpful and allowed me to fix those mistakes.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Designing Java components with interfaces and abstract classes
+- JUnit testing Java components
+- Applying research and feedback to fix mistakes and bugs
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+I don't hate the topic that I picked but I am also not more interested in it. When I build another component in the future I will end up going in a different direction so that I can have a variety of components and hopefully pick up different skills from it.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I feel that I have a good set of skills in Java specifically but since I want to go into Cybersecurity, I have reached out to my cousin who works in Cybersecurity and I am trying to build my skills in that area too. I have been given some good resources and websites that I can use to build my skills in Cybersecurity. Hopefully, I can build those skills over winter break.
 
 ## Assignment Advice
 
