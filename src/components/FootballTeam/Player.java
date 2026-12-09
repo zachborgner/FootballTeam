@@ -10,9 +10,9 @@ public final class Player {
      */
     public enum Position {
         /** Quarterback. */
-        QuarterBack,
+        Quarterback,
         /** Running Back. */
-        RunningBack,
+        Runningback,
         /** Wide Receiver. */
         WideReceiver,
         /** Tight End. */
