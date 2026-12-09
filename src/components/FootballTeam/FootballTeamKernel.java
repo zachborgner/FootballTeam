@@ -12,7 +12,7 @@ public interface FootballTeamKernel extends Standard<FootballTeam> {
      *
      * @param player
      *            player to add
-     * @requires player is non-null and has a unique name
+     * @requires no existing player has the same name
      * @updates {@code this}
      * @ensures hasPlayer(player.getName())
      */

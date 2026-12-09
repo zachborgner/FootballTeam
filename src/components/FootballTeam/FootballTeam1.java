@@ -4,7 +4,10 @@ import components.sequence.Sequence;
 import components.sequence.Sequence1L;
 
 /**
- * {@code FootballTeam1}.
+ * A football roster represented as a sequence of players.
+ *
+ * @convention no two players on the team have the same name
+ * @correspondence this = [players in rep]
  */
 public final class FootballTeam1 extends FootballTeamSecondary {
 

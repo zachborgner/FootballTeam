@@ -11,7 +11,7 @@ public abstract class FootballTeamSecondary implements FootballTeam {
         boolean hasPlayer = false;
 
         for (int i = 0; i < this.size(); i++) {
-            if (this.findPlayer(i).getName().equals(name)) {
+            if (this.playerAt(i).getName().equals(name)) {
                 hasPlayer = true;
                 break;
             }
@@ -25,8 +25,8 @@ public abstract class FootballTeamSecondary implements FootballTeam {
         Player player = null;
 
         for (int i = 0; i < this.size(); i++) {
-            if (this.findPlayer(i).getName().equals(name)) {
-                player = this.findPlayer(i);
+            if (this.playerAt(i).getName().equals(name)) {
+                player = this.playerAt(i);
                 break;
             }
         }
@@ -39,8 +39,8 @@ public abstract class FootballTeamSecondary implements FootballTeam {
         Player player = null;
 
         for (int i = 0; i < this.size(); i++) {
-            if (this.findPlayer(i).getNumber() == number) {
-                player = this.findPlayer(i);
+            if (this.playerAt(i).getNumber() == number) {
+                player = this.playerAt(i);
                 break;
             }
         }
@@ -49,14 +49,21 @@ public abstract class FootballTeamSecondary implements FootballTeam {
 
     @Override
     public final boolean equals(Object obj) {
-        if (obj == null) {
-            return false;
-        }
         if (!(obj instanceof FootballTeam)) {
             return false;
         }
-        FootballTeam ft = (FootballTeam) obj;
-        return this.size() == ft.size();
+
+        FootballTeam other = (FootballTeam) obj;
+        if (this.size() != other.size()) {
+            return false;
+        }
+
+        for (int i = 0; i < this.size(); i++) {
+            if (!this.playerAt(i).equals(other.playerAt(i))) {
+                return false;
+            }
+        }
+        return true;
     }
 
     @Override
@@ -72,7 +79,7 @@ public abstract class FootballTeamSecondary implements FootballTeam {
     public final String toString() {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < this.size(); i++) {
-            sb.append(this.findPlayer(i).toString());
+            sb.append(this.playerAt(i));
             if (i < this.size() - 1) {
                 sb.append(", ");
             }
