@@ -70,7 +70,7 @@ public abstract class FootballTeamSecondary implements FootballTeam {
     public final int hashCode() {
         int hash = 0;
         for (int i = 0; i < this.size(); i++) {
-            hash += this.findPlayer(i).hashCode();
+            hash += this.playerAt(i).hashCode();
         }
         return hash;
     }

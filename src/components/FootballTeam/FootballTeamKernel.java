@@ -8,7 +8,7 @@ import components.standard.Standard;
 public interface FootballTeamKernel extends Standard<FootballTeam> {
 
     /**
-     * Adds a player to the team.
+     * Adds a player to the front of {@code this}.
      *
      * @param player
      *            player to add
@@ -37,7 +37,7 @@ public interface FootballTeamKernel extends Standard<FootballTeam> {
      *            the zero-based roster index
      * @return the player at index
      * @requires 0 <= index and index < |this|
-     * @ensures playerAt = this[index, index + 1)
+     * @ensures playerAt = this[index]
      */
     Player playerAt(int index);
 
