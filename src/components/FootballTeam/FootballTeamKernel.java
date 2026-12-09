@@ -31,6 +31,17 @@ public interface FootballTeamKernel extends Standard<FootballTeam> {
     Player removePlayer(String name);
 
     /**
+     * Returns the player at the given roster index.
+     *
+     * @param index
+     *            the zero-based roster index
+     * @return the player at index
+     * @requires 0 <= index and index < |this|
+     * @ensures playerAt = this[index, index + 1)
+     */
+    Player playerAt(int index);
+
+    /**
      * Returns the number of players on the team.
      *
      * @return size of FootballTeam

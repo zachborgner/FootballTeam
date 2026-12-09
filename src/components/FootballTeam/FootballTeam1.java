@@ -72,6 +72,14 @@ public final class FootballTeam1 extends FootballTeamSecondary {
     }
 
     @Override
+    public Player playerAt(int index) {
+        assert index >= 0 : "Violation of: index >= 0";
+        assert index < this.size() : "Violation of: index < |this|";
+
+        return this.rep.entry(index);
+    }
+
+    @Override
     public int size() {
         return this.rep.length();
     }
