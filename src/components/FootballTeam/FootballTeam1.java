@@ -42,7 +42,8 @@ public final class FootballTeam1 extends FootballTeamSecondary {
 
     @Override
     public void transferFrom(FootballTeam source) {
-        assert source != null : "Violation of: source is not null";
+        assert source instanceof FootballTeam1 : "Violation of: source is of "
+                + "dynamic type FootballTeam1";
         assert source != this : "Violation of: source is not this";
 
         FootballTeam1 localSource = (FootballTeam1) source;

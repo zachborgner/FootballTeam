@@ -3,7 +3,7 @@ package components.FootballTeam;
 import components.standard.Standard;
 
 /**
- * Represents a football team.
+ * Kernel interface for the FootballTeam type.
  */
 public interface FootballTeamKernel extends Standard<FootballTeam> {
 

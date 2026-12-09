@@ -1,7 +1,7 @@
 package components.FootballTeam;
 
 /**
- * Represents a football team.
+ * Secondary implementation of {@code FootballTeam}.
  */
 public abstract class FootballTeamSecondary implements FootballTeam {
 

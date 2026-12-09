@@ -1,7 +1,7 @@
 package components.FootballTeam;
 
 /**
- * {@code FootballTeam}.
+ * A football team with a roster of players.
  */
 public interface FootballTeam extends FootballTeamKernel {
 
